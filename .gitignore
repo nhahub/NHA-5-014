@@ -1,0 +1,7 @@
+data/*
+!data/README.txt
+outputs/*
+!outputs/README.txt
+__pycache__/
+.ipynb_checkpoints/
+.venv/

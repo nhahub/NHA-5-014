@@ -1,0 +1,15 @@
+{
+  "revenue": 19642692.150000002,
+  "orders": 39516,
+  "customers": 5852,
+  "products": 4707,
+  "avg_order_value": 497.08199590039476,
+  "date_from": "2009-12-01",
+  "date_to": "2011-12-09",
+  "best_forecast_method": "Seasonal naive",
+  "raw_rows": 1067371,
+  "duplicates_removed": 34335,
+  "description_rows_dropped": 361,
+  "clean_sales_rows": 1003214,
+  "guest_share": 0.22591092229574147
+}
