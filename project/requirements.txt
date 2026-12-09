@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2      # needs OneHotEncoder(sparse_output=..., min_frequency=...)
+matplotlib>=3.7
+seaborn>=0.12
+openpyxl>=3.1          # only needed if you load the .xlsx version of the dataset
+streamlit>=1.30
+jupyter
