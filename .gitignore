@@ -1,7 +1,22 @@
+# Data
 data/*
 !data/README.txt
+
+# Outputs
 outputs/*
 !outputs/README.txt
+
+# Python
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+
+# Virtual Environment
 .venv/
+venv/
+
+# Environment Variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
